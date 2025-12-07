@@ -1,14 +1,14 @@
 # 실습 결과 이미지
-*sqlite3.exe 실행 화면
+## sqlite3.exe 실행 화면
 <img width="474" height="482" alt="KakaoTalk_20251205_201244917" src="https://github.com/user-attachments/assets/3df26d74-fd43-472c-807f-e101eaca8387" />
 
-*CREATE TABLE 실행 및 .table 확인 화면
+## CREATE TABLE 실행 및 .table 확인 화면
 ![KakaoTalk_20251207_183540250](https://github.com/user-attachments/assets/bdcffa73-947e-4186-9b7b-b823454f2ebf)
 
-*INSERT 실행 및 SELECT 조회 결과 화면 (오류 메시지 포함)
+## INSERT 실행 및 SELECT 조회 결과 화면 (오류 메시지 포함)
 ![KakaoTalk_20251207_183650582](https://github.com/user-attachments/assets/ead63279-b81a-423c-8099-4184816ee0f2)
 
-*.save 및 .open 실행 화면
+## .save 및 .open 실행 화면
 <img width="466" height="484" alt="KakaoTalk_20251205_203625853" src="https://github.com/user-attachments/assets/26ba4042-122a-4bbe-99c8-9e35fa5f68cf" />
 
 # 실습소감
